@@ -11,3 +11,4 @@ captures/
 output.json
 app/build/
 build_log.txt
+keystore.properties

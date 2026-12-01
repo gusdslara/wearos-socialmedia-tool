@@ -36,6 +36,10 @@ adb connect <WATCH_IP>:<PORT>
 adb install -r app/build/outputs/apk/debug/app-debug.apk
 ```
 
+### 3. Automatic updates
+Release builds update themselves (module `gl-updater`). Publish with
+`../apps-hub/publish.py android wearos-socialmedia-tool app/build/outputs/apk/release/app-release.apk --channel wearos`.
+
 ---
 
 ## 📜 Architecture & Technologies

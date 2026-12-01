@@ -1,2 +1,3 @@
 rootProject.name = "socialnetwork_wearOS"
 include ':app'
+include ':gl-updater'
